@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T12:54:48.498Z",
+  "generated_at": "2026-12-14T18:41:17.321Z",
   "sources": [
     {
       "id": "recipetineats",
       "name": "RecipeTin Eats",
       "url": "https://www.recipetineats.com",
       "emoji": "🍜",
-      "count": 1546,
+      "count": 1548,
       "file": "recipetineats.json",
-      "updated_at": "2026-12-07T12:43:59.750Z"
+      "updated_at": "2026-12-14T18:30:12.172Z"
     },
     {
       "id": "bbcgoodfood",
@@ -17,7 +17,7 @@
       "emoji": "🥘",
       "count": 1997,
       "file": "bbcgoodfood.json",
-      "updated_at": "2026-12-07T12:54:48.498Z"
+      "updated_at": "2026-12-14T18:41:17.320Z"
     }
   ]
 }
